@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" role="img" aria-labelledby="title desc">
+  <title id="title">Слоёный праздничный торт</title>
+  <desc id="desc">Иллюстрация торта с кремовыми завитками, ягодами и посыпкой</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2d8ad"/><stop offset=".58" stop-color="#dba875"/><stop offset="1" stop-color="#bd805d"/></linearGradient>
+    <linearGradient id="top" x1=".1" x2=".9" y1="0" y2="1"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#f0dfc5"/></linearGradient>
+    <linearGradient id="berry" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d67d70"/><stop offset="1" stop-color="#9e4f4c"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <circle cx="305" cy="292" r="245" fill="#eadcc5" opacity=".42"/>
+  <circle cx="305" cy="292" r="217" fill="none" stroke="#bd9470" stroke-width="1" stroke-dasharray="2 9" opacity=".55"/>
+  <path d="M79 196c-14-35-3-57 19-65m377 317c15 30 7 51-12 63" fill="none" stroke="#b68161" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#bc7468"><circle cx="82" cy="277" r="5"/><circle cx="493" cy="191" r="4"/><circle cx="153" cy="108" r="3"/><circle cx="445" cy="431" r="6"/></g>
+  <g fill="#bf9c58"><circle cx="468" cy="264" r="3"/><circle cx="128" cy="400" r="4"/><circle cx="407" cy="120" r="3"/><circle cx="211" cy="500" r="3"/></g>
+  <ellipse cx="306" cy="509" rx="186" ry="27" fill="#6d4937" opacity=".18" filter="url(#shadow)"/>
+  <path d="M121 412v29c0 36 82 66 184 66s184-30 184-66v-29" fill="#f7edda" stroke="#cda77c" stroke-width="2"/>
+  <ellipse cx="305" cy="411" rx="184" ry="58" fill="#fff8e9" stroke="#cda77c" stroke-width="2"/>
+  <path d="M121 402c0 24 34 31 48 39 15 9 19 22 34 22s20-14 35-14 20 14 35 14 20-14 35-14 20 14 35 14 20-14 35-14 20 14 35 14 22-17 37-23c22-10 45-15 45-38v-15H121Z" fill="#f1ddbf"/>
+  <path d="M152 330v29c0 31 69 56 154 56s154-25 154-56v-29" fill="url(#base)" stroke="#b77f5c" stroke-width="2"/>
+  <ellipse cx="306" cy="329" rx="154" ry="48" fill="#fff3df" stroke="#c69a70" stroke-width="2"/>
+  <path d="M152 324c0 19 29 26 44 32 14 6 18 18 31 18s18-12 32-12 18 12 32 12 18-12 32-12 18 12 32 12 18-12 32-12 18 12 32 12 21-14 34-19c20-8 39-14 39-31v-12H152Z" fill="#f8e9cf"/>
+  <path d="M183 249v22c0 28 55 50 123 50s123-22 123-50v-22" fill="url(#base)" stroke="#b77f5c" stroke-width="2"/>
+  <ellipse cx="306" cy="249" rx="123" ry="39" fill="url(#top)" stroke="#c69a70" stroke-width="2"/>
+  <path d="M188 245c2 16 22 20 33 26 10 5 14 14 24 14s14-10 24-10 14 10 24 10 14-10 24-10 14 10 24 10 14-10 24-10 14 10 24 10 17-12 27-17c11-5 24-8 26-22" fill="none" stroke="#fffaf0" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#bf7467">
+    <path d="M253 202c-19-23-2-39 11-30 4-18 27-12 25 5 18-7 29 13 12 27-12 10-34 8-48-2Z"/>
+    <path d="M322 192c-17-21-2-35 10-26 4-16 25-11 23 5 16-7 26 12 11 24-11 9-31 8-44-3Z"/>
+    <path d="M293 224c-12-15-1-25 7-19 3-12 18-8 17 4 12-5 18 8 8 17-8 7-23 6-32-2Z"/>
+  </g>
+  <g fill="#74815d"><path d="m266 177 7-17 5 16 15-8-9 16Z"/><path d="m333 169 5-15 6 15 14-7-8 15Z"/><path d="m299 207 4-12 5 12 11-5-7 12Z"/></g>
+  <g fill="#fff8e8"><path d="M213 270c0-8 7-14 15-14s15 6 15 14c0 7-7 13-15 13s-15-6-15-13Zm133-22c0-8 7-14 15-14s15 6 15 14c0 7-7 13-15 13s-15-6-15-13Z"/></g>
+  <g fill="#b87668"><circle cx="231" cy="269" r="3"/><circle cx="361" cy="246" r="3"/><circle cx="274" cy="289" r="2.5"/><circle cx="325" cy="285" r="2.5"/></g>
+  <g stroke-linecap="round" stroke-width="4"><path stroke="#bb7468" d="m185 350 9 7m42-16-6 9m44 20 8-9m34-18 8 9m41-5-5 10m46-15-9 7m-220-20 7 4m158 8 8-4"/><path stroke="#718260" d="m214 378 8-7m102 2 7 8m75-25 7-6m-179 17-7-6"/><path stroke="#bd9957" d="m261 347-2 10m102 25 2-9m-98-26 9 5m75-1 8 4"/></g>
+  <path d="M84 478c26 6 39 3 53-5m326-298c21 5 35 3 49-6" fill="none" stroke="#b98764" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
